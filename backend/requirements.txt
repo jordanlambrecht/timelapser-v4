@@ -11,21 +11,21 @@ sqlalchemy==2.0.41
 
 # Image processing (for worker integration)
 opencv-python==4.11.0.86
-Pillow==12.1.1
+Pillow==13.0.0
 
 # Async and scheduling
 asyncio-throttle==1.0.2
 apscheduler==3.11.0
 
 # HTTP requests for SSE broadcasting
-requests==2.32.4
+requests==2.34.2
 
 # Utilities
-python-multipart==0.0.22
-python-dotenv==1.1.0
+python-multipart==0.0.37
+python-dotenv==1.2.4
 loguru==0.7.3
 psutil
 
 # Development Only
-pytest==8.4.0
-pytest-asyncio==1.0.0
+pytest==9.2.0
+pytest-asyncio==1.5.0
